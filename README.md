@@ -53,6 +53,16 @@ The NE555 timer IC generates the timing signal, while the transistor drives the 
 - Images/ – Project photographs
 - BOM/ – Bill of Materials
 
+## Download Gerber Files
+
+[Download Gerber ZIP](gerber/gerber_files.zip)
+
+<p align="center">
+  <a href="gerber/gerber_files.zip">
+    <img src="https://img.shields.io/badge/Click Download-Gerber%20Files-green?style=for-the-badge&logo=github" alt="Download Gerber Files">
+  </a>
+</p>
+
 ## PCB Manufacturing
 
 <p align="center">
