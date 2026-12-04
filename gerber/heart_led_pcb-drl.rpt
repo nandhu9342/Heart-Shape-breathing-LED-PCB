@@ -1,0 +1,26 @@
+Drill report for heart_led_pcb.kicad_pcb
+Created on 2026-11-06T17:05:40+0530
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'heart_led_pcb-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.750mm  0.0295"  (3 holes)
+    T2  0.800mm  0.0315"  (12 holes)
+    T3  0.900mm  0.0354"  (28 holes)
+    T4  1.000mm  0.0394"  (5 holes)
+    T5  1.100mm  0.0433"  (2 holes)
+
+    Total plated holes count 50
+
+
+Drill file 'heart_led_pcb-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0
