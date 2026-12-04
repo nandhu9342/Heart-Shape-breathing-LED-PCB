@@ -2,6 +2,10 @@
 
 A custom heart-shaped LED breathing circuit designed using the NE555 timer IC and KiCad.
 
+<p align="center">
+  <img src="pcb_images/pcb4.jpeg" width="280">
+</p>
+
 ## Project Overview
 
 This project is a heart-shaped PCB featuring multiple red LEDs that create a breathing (fading in and fading out) lighting effect.
@@ -17,6 +21,12 @@ The NE555 timer IC generates the timing signal, while the transistor drives the 
 - Compact PCB layout
 - Designed using KiCad
 
+## Schematic diagram
+
+<p align="center">
+  <img src="pcb_images/circuit.jpeg" width="480">
+</p>
+
 ## Components Used
 
 | Component | Quantity |
@@ -30,6 +40,12 @@ The NE555 timer IC generates the timing signal, while the transistor drives the 
 | Diode | 1 |
 | Power supply | 5v to 9v |
 
+## 3D View
+
+<p align="center">
+  <img src="pcb_images/3D_view.png" width="480">
+</p>
+
 ## Repository Structure
 
 - Gerber/ – PCB manufacturing files
@@ -39,15 +55,13 @@ The NE555 timer IC generates the timing signal, while the transistor drives the 
 
 ## PCB Manufacturing
 
+<p align="center">
+  <img src="pcb_images/pcb2.jpeg" width="280">
+</p>
+
 The Gerber files are provided for PCB fabrication.
 
 Download the Gerber ZIP from the Gerber folder and upload it to your preferred PCB manufacturer.
-
-## Future Improvements
-
-- Improved LED current control
-- Optimized PCB layout
-- Additional PCB design variations
 
 ## Author
 
