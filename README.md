@@ -37,7 +37,7 @@ The NE555 timer IC generates the timing signal, while the transistor drives the 
 | 50k-100k Potentiometer | 1 |
 | 100Ω Resistor | 1 |
 | 220µf/16v Capacitor | 1 |
-| 1n5719 Diode | 1 |
+| 1n5819 Diode | 1 |
 | Power supply | 5v to 9v |
 
 ## 3D View
