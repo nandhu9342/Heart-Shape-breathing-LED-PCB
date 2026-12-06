@@ -34,10 +34,10 @@ The NE555 timer IC generates the timing signal, while the transistor drives the 
 | NE555 Timer IC | 1 |
 | BC547b NPN Transistor | 1 |
 | Red LEDs 5mm | 14 |
-| 100k-500k Potentiometer | 1 |
+| 50k-100k Potentiometer | 1 |
 | 100Ω Resistor | 1 |
 | 220µf/16v Capacitor | 1 |
-| Diode | 1 |
+| 1n5719 Diode | 1 |
 | Power supply | 5v to 9v |
 
 ## 3D View
@@ -74,9 +74,7 @@ The Gerber files are provided for PCB fabrication.
 Download the Gerber ZIP from the Gerber folder and upload it to your preferred PCB manufacturer.
 
 ## Author
-
-Nandhu
-Electronics & Electrical Engineering
+@techbynandhu
 GitHub: https://github.com/nandhu9342
 
 Instagram: @TechbyNandhu
